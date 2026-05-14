@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.Python
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Conda
+.conda/
+
+# Dataset — too large for GitHub
+dataset/
+train_images/
+train.csv
+
+# Model files — too large for GitHub
+model/*.h5
+model/*.keras
+model/*.npy
+model/*.weights.h5
+
+# Uploads folder — user uploaded images
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Mac system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+
+# Logs
+*.log

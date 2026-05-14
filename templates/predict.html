@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DR Detection - Predict</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="/" class="nav-logo">NEUROSIGHT</a>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/predict" class="active">Predict</a>
+                <a href="/compare">Comparison</a>
+                <a href="/blog">Research</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="section-inner">
+            <h1>Retinopathy Detection</h1>
+            <p>Upload a retinal fundus photograph to analyze for signs of diabetic retinopathy</p>
+        </div>
+    </div>
+
+    <div class="predict-wrapper">
+
+        <div class="predict-card">
+
+            <!-- Upload area -->
+            <div class="upload-box" id="uploadBox">
+                <input type="file" id="fileInput" accept="image/*" hidden>
+                <div class="upload-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                        <polyline points="17 8 12 3 7 8"/>
+                        <line x1="12" y1="3" x2="12" y2="15"/>
+                    </svg>
+                </div>
+                <p class="upload-text">Click to upload or drag and drop</p>
+                <p class="upload-hint">PNG, JPG or JPEG — retinal fundus images only</p>
+            </div>
+
+            <!-- Preview -->
+            <div class="preview-container" id="previewContainer">
+                <img id="previewImage" src="" alt="Uploaded retinal image">
+                <button class="remove-btn" id="removeBtn">Remove image</button>
+            </div>
+
+            <!-- Predict button -->
+            <button class="predict-btn" id="predictBtn" disabled>
+                <span id="btnText">Analyze Image</span>
+                <span id="btnLoader" class="loader" style="display:none;"></span>
+            </button>
+
+            <!-- Error -->
+            <div class="error-box" id="errorBox" style="display:none;">
+                <p id="errorText"></p>
+            </div>
+
+            <!-- Result -->
+            <div class="result-section" id="resultSection" style="display:none;">
+                <hr class="divider">
+                <h3>Analysis Result</h3>
+
+                <div class="result-card" id="resultCard">
+                    <div class="result-label" id="resultLabel"></div>
+                    <div class="result-confidence" id="resultConfidence"></div>
+                </div>
+
+                <div class="result-detail">
+                    <p id="resultDescription"></p>
+                    <p class="advice-text" id="resultAdvice"></p>
+                </div>
+
+                <button class="reset-btn" id="resetBtn">Analyze Another Image</button>
+            </div>
+
+        </div>
+
+        <!-- Side info -->
+        <div class="predict-info">
+            <div class="info-card">
+                <p class="info-heading">Instructions</p>
+                <ul class="info-list-plain">
+                    <li>Upload a clear retinal fundus photograph</li>
+                    <li>The image must be taken with a fundus camera</li>
+                    <li>Supported formats: PNG, JPG, JPEG</li>
+                    <li>Maximum file size: 16 MB</li>
+                    <li>The system will reject non-retinal images automatically</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <p class="info-heading">Severity Levels</p>
+                <div class="severity-list">
+                    <div class="severity-row">
+                        <span class="severity-dot dot-none"></span>
+                        <div>
+                            <strong>No DR</strong>
+                            <p>No signs detected</p>
+                        </div>
+                    </div>
+                    <div class="severity-row">
+                        <span class="severity-dot dot-mild"></span>
+                        <div>
+                            <strong>Mild</strong>
+                            <p>Microaneurysms present</p>
+                        </div>
+                    </div>
+                    <div class="severity-row">
+                        <span class="severity-dot dot-moderate"></span>
+                        <div>
+                            <strong>Moderate</strong>
+                            <p>Vessel blockage or leaking</p>
+                        </div>
+                    </div>
+                    <div class="severity-row">
+                        <span class="severity-dot dot-severe"></span>
+                        <div>
+                            <strong>Severe</strong>
+                            <p>Significant vessel damage</p>
+                        </div>
+                    </div>
+                    <div class="severity-row">
+                        <span class="severity-dot dot-critical"></span>
+                        <div>
+                            <strong>Proliferative</strong>
+                            <p>Abnormal vessel growth</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-card disclaimer-card">
+                <p>This tool is for educational purposes only and does not replace professional medical diagnosis.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+       <footer class="footer">
+    <div class="footer-inner">
+        <p class="footer-brand">NEUROSIGHT</p>
+        <p class="footer-sub">A Web-Based Deep Learning System for Diabetic Retinopathy Detection</p>
+        <p class="footer-credit">Made by <strong>Vishwa Deepak Kumar</strong></p>
+        <div class="footer-links">
+            <a href="https://www.instagram.com/vishwa_deepak_kumar?igsh=MWhxa25iNGh3MWJzbA==" target="_blank">Instagram</a>
+            <span class="footer-dot">·</span>
+            <a href="https://www.linkedin.com/in/vishwa-deepak-kumar-0a47a42b9" target="_blank">LinkedIn</a>
+        </div>
+    </div>
+</footer>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

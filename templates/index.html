@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DR Detection - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="/" class="nav-logo">NEUROSIGHT</a>
+            <div class="nav-links">
+                <a href="/" class="active">Home</a>
+                <a href="/predict">Predict</a>
+                <a href="/compare">Comparison</a>
+                <a href="/blog">Research</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-inner">
+            <!-- <span class="hero-tag">Final Year Project — Deep Learning</span> -->
+            <h1>Diabetic Retinopathy<br>Detection System</h1>
+            <p class="hero-desc">
+                An automated screening tool that uses EfficientNetB0 deep learning model
+                to analyze retinal fundus photographs and classify the severity of
+                diabetic retinopathy across five stages.
+            </p>
+            <a href="/predict" class="btn-primary">Start Detection</a>
+        </div>
+    </section>
+
+    <!-- What is DR -->
+    <section class="section">
+        <div class="section-inner">
+            <h2 class="section-title">What is Diabetic Retinopathy?</h2>
+            <p class="section-text">
+                Diabetic retinopathy (DR) is a diabetes-related eye disease and one of the
+                leading causes of blindness worldwide. It occurs when high blood sugar levels
+                damage the blood vessels in the retina — the light-sensitive layer at the
+                back of the eye.
+            </p>
+            <p class="section-text">
+                Over time, these damaged vessels can leak fluid, swell, or grow abnormally,
+                gradually impairing vision. In advanced stages, new abnormal blood vessels
+                grow on the retina and can cause severe, irreversible vision loss.
+            </p>
+            <p class="section-text">
+                Early detection is critical. When caught in the early stages, diabetic
+                retinopathy can be managed effectively through blood sugar control, laser
+                therapy, or injections. Left untreated, it leads to permanent blindness.
+            </p>
+        </div>
+    </section>
+
+    <!-- Stats row -->
+    <section class="stats-section">
+        <div class="stats-inner">
+            <div class="stat-item">
+                <span class="stat-number">537M</span>
+                <span class="stat-label">Adults living with diabetes worldwide</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number">1 in 3</span>
+                <span class="stat-label">People with diabetes develop retinopathy</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number">90%</span>
+                <span class="stat-label">Of blindness cases are preventable</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5 Stages -->
+    <section class="section bg-light">
+        <div class="section-inner">
+            <h2 class="section-title">The 5 Stages of Diabetic Retinopathy</h2>
+            <p class="section-text">
+                DR is classified into five severity levels based on the extent of retinal
+                damage visible in a fundus photograph.
+            </p>
+            <div class="stages-grid">
+                <div class="stage-card">
+                    <div class="stage-dot dot-none"></div>
+                    <h3>Stage 0 — No DR</h3>
+                    <p>No signs of diabetic retinopathy are present. The retina appears completely normal with no visible damage to blood vessels.</p>
+                </div>
+                <div class="stage-card">
+                    <div class="stage-dot dot-mild"></div>
+                    <h3>Stage 1 — Mild</h3>
+                    <p>Small balloon-like swellings called microaneurysms appear in the walls of the retinal blood vessels. This is the earliest detectable stage.</p>
+                </div>
+                <div class="stage-card">
+                    <div class="stage-dot dot-moderate"></div>
+                    <h3>Stage 2 — Moderate</h3>
+                    <p>Blood vessels that nourish the retina begin to swell, become blocked, or leak. This disrupts normal blood flow to the retina.</p>
+                </div>
+                <div class="stage-card">
+                    <div class="stage-dot dot-severe"></div>
+                    <h3>Stage 3 — Severe</h3>
+                    <p>Many more blood vessels are blocked, depriving large areas of the retina of blood supply. The retina signals the body to grow new vessels.</p>
+                </div>
+                <div class="stage-card">
+                    <div class="stage-dot dot-critical"></div>
+                    <h3>Stage 4 — Proliferative</h3>
+                    <p>Abnormal new blood vessels grow on the surface of the retina and into the vitreous. These vessels are fragile and bleed easily, causing severe vision loss.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section">
+        <div class="section-inner">
+            <h2 class="section-title">How This System Works</h2>
+            <div class="steps-list">
+                <div class="step-item">
+                    <span class="step-num">01</span>
+                    <div class="step-content">
+                        <h3>Upload Retinal Image</h3>
+                        <p>Upload a retinal fundus photograph. The system automatically validates whether the uploaded image is a genuine retinal image before processing.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <span class="step-num">02</span>
+                    <div class="step-content">
+                        <h3>Deep Learning Analysis</h3>
+                        <p>The image is analyzed by an EfficientNetB0 model trained on the APTOS 2019 dataset containing 3,662 clinically graded retinal photographs.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <span class="step-num">03</span>
+                    <div class="step-content">
+                        <h3>Severity Classification</h3>
+                        <p>The model classifies the image into one of five DR severity stages and provides a confidence score along with medical guidance.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="cta-row">
+                <a href="/predict" class="btn-primary">Try the Detection Tool</a>
+                <a href="/compare" class="btn-secondary">View Visual Comparison</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Disclaimer -->
+    <!-- <section class="disclaimer-section">
+        <div class="section-inner">
+            <p class="disclaimer-text">
+                This tool is developed as a final year academic project for educational and research purposes only.
+                It is not a substitute for professional medical diagnosis or ophthalmological examination.
+                Always consult a qualified medical professional for clinical decisions.
+            </p>
+        </div>
+    </section> -->
+
+    <footer class="footer">
+       <footer class="footer">
+    <div class="footer-inner">
+        <p class="footer-brand">NEUROSIGHT</p>
+        <p class="footer-sub">A Web-Based Deep Learning System for Diabetic Retinopathy Detection</p>
+        <p class="footer-credit">Made by <strong>Vishwa Deepak Kumar</strong></p>
+        <div class="footer-links">
+            <a href="https://www.instagram.com/vishwa_deepak_kumar?igsh=MWhxa25iNGh3MWJzbA==" target="_blank">Instagram</a>
+            <span class="footer-dot">·</span>
+            <a href="https://www.linkedin.com/in/vishwa-deepak-kumar-0a47a42b9" target="_blank">LinkedIn</a>
+        </div>
+    </div>
+</footer>
+    </footer>
+
+</body>
+</html>

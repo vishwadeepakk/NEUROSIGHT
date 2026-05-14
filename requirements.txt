@@ -1,0 +1,12 @@
+tensorflow==2.13.0
+tensorflow-metal==1.0.1
+flask
+opencv-python==4.8.0.76
+pillow
+numpy==1.24.3
+pandas
+scikit-learn
+matplotlib
+tqdm
+werkzeug
+h5py
