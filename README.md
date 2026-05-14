@@ -32,25 +32,34 @@ dataset to classify retinal images into:
 ---
 
 ## Project Structure
-NEUROSIGHT/
-├── app.py                  # Flask web application
-├── train_model.py          # Model training script
-├── prepare_dataset.py      # Dataset preparation
-├── preprocess_images.py    # CLAHE preprocessing
-├── evaluate_model.py       # Model evaluation
-├── templates/              # HTML pages
-│   ├── index.html          # Landing page
-│   ├── predict.html        # Prediction page
-│   ├── compare.html        # Visual comparison
-│   └── blog.html           # Research page
-├── static/
-│   ├── css/style.css       # Stylesheet
-│   ├── js/main.js          # JavaScript
-│   └── uploads/            # Temporary upload storage
-├── model/
-│   └── class_indices.json  # Class mapping file
-└── requirements.txt        # Python dependencies
+## Project Structure
 
+```text
+NEUROSIGHT/
+│
+├── app.py
+├── train_model.py
+├── evaluate_model.py
+├── prepare_dataset.py
+├── preprocess_images.py
+├── requirements.txt
+│
+├── templates/
+│   ├── index.html
+│   ├── predict.html
+│   ├── compare.html
+│   └── blog.html
+│
+├── static/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── main.js
+│   └── uploads/
+│
+└── model/
+    └── class_indices.json
+```
 ---
 
 ## Installation and Setup
