@@ -57,7 +57,7 @@ NEUROSIGHT/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/NEUROSIGHT.git
+git clone https://github.com/vishwadeepakk/NEUROSIGHT.git
 cd NEUROSIGHT
 ```
 
@@ -113,8 +113,8 @@ Open browser at: http://localhost:5001
 BCA VI Semester
 CCET, IPS, University of Allahabad
 
-- Instagram: [@vishwa_deepak_kumar](https://www.instagram.com/vishwa_deepak_kumar)
-- LinkedIn: [Vishwa Deepak Kumar](https://www.linkedin.com/in/vishwa-deepak-kumar-0a47a42b9)
+- X: [Vishwa_Deepak_Kumar](https://x.com/vishwa_deepakk)
+- LinkedIn: [Vishwa Deepak Kumar](www.linkedin.com/in/vishwa-deepak-kumar-302a3840a)
 
 ---
 
